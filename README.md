@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/sanvikaushik29">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:db61a2&height=200&section=header&text=Hello!%20I'm%20Sanvi%20Kaushik&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn" width="100%" alt="Hello! I&#39;m Sanvi Kaushik" />
+    <img src="art/header-dark.png" width="100%" alt="Sanvi Kaushik" />
   </a>
 </p>
 

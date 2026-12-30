@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/sanvikaushik29">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=858&text=Hello!%20I'm%20Sanvi%20Kaushik" alt="Hello! I&#39;m Sanvi Kaushik" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:db61a2&height=200&section=header&text=Hello!%20I'm%20Sanvi%20Kaushik&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn" width="100%" alt="Hello! I&#39;m Sanvi Kaushik" />
   </a>
 </p>
 
@@ -51,9 +51,9 @@ Software Developer who loves experimenting with emerging technologies, and pract
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,100:2ea043&height=70&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:db61a2&height=70&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1500&color=2ea043&vCenter=true&width=800&height=50&lines=My%20Projects;Things%20I%20have%20built" alt="My Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1500&color=a371f7&vCenter=true&width=800&height=50&lines=My%20Projects;Things%20I%20have%20built" alt="My Projects" />
 
 ### 💰 [FinSight](https://github.com/sanvikaushik29/FinSight) — AI-Powered Personal Finance App
 
@@ -95,7 +95,7 @@ Software Developer who loves experimenting with emerging technologies, and pract
 
 **Tools & Technologies:** Python • LangGraph • LangChain • FastAPI • FAISS • Tavily • Streamlit • MongoDB
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,100:2ea043&height=70&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:db61a2&height=70&section=footer" width="100%" alt="" />
 
 ### 🔗 Connect With Me
 
